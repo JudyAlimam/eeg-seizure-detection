@@ -1,59 +1,72 @@
 # EEG-Based Epileptic Seizure Detection
 
-Machine learning project for detecting epileptic seizures from EEG signal data using exploratory data analysis, signal-based features, preprocessing, and classification models.
+A data science project focused on analyzing EEG signal data to identify patterns associated with epileptic seizures through exploratory data analysis, preprocessing, feature engineering, signal analysis, and predictive modeling.
 
 ## Project Overview
 
-Epileptic seizures produce abnormal electrical activity in the brain that can be captured through electroencephalography (EEG).
+Electroencephalography (EEG) records electrical activity in the brain and can provide valuable information for analyzing epileptic seizure patterns.
 
-This project investigates the use of machine learning to distinguish seizure from non-seizure EEG samples. The original EEG dataset contains 178 signal measurements per sample and was reformulated as a binary classification problem:
+This project applies a complete data science workflow to EEG data to explore differences between seizure and non-seizure signals and evaluate predictive models for seizure detection.
+
+The original dataset contains 178 EEG signal measurements per sample. For predictive analysis, the target was reformulated as a binary classification problem:
 
 - `0` — Non-Seizure
 - `1` — Seizure
 
-The project includes exploratory data analysis, preprocessing, feature engineering, class balancing, model training, and performance evaluation.
+The project combines exploratory data analysis, signal-based feature analysis, preprocessing, class balancing, predictive modeling, and performance evaluation.
 
 ---
 
-## Machine Learning Pipeline
+## Data Science Workflow
 
-The project followed the following workflow:
+The project followed these main stages:
 
-1. EEG data exploration and visualization
-2. Binary target transformation
-3. Data preprocessing
-4. Feature engineering
-5. Handling class imbalance
-6. Model training
-7. Model evaluation and comparison
-
-Three classification models were evaluated:
-
-- Logistic Regression
-- Random Forest
-- Support Vector Machine (SVM)
+1. Data understanding and exploration
+2. Data cleaning and preprocessing
+3. Exploratory data analysis (EDA)
+4. EEG signal visualization
+5. Binary target transformation
+6. Feature engineering and signal-based analysis
+7. Handling class imbalance
+8. Predictive model development
+9. Model evaluation and comparison
+10. Interpretation of results
 
 ---
 
-## EEG Signal Analysis
+## Exploratory Data Analysis
 
-Exploratory analysis showed clear differences between seizure and non-seizure EEG signal behavior.
+EDA was used to investigate the structure and behavior of the EEG data and identify differences between seizure and non-seizure observations.
 
 ### EEG Signal Distribution
 
+The signal distributions show differences in the spread and behavior of EEG values between seizure and non-seizure samples.
+
 ![EEG Signal Distribution](results/eeg_signal_distribution.png)
 
-### Peak Signal Comparison
+### Peak Signal Analysis
 
-Seizure samples demonstrated substantially larger peak signal values than non-seizure samples, highlighting differences in EEG signal intensity.
+Peak EEG signal values were compared between the two classes. Seizure samples showed substantially higher peak signal values, providing a useful distinction during exploratory analysis.
 
 ![Peak Signal Comparison](results/peak_signal_comparison.png)
 
 ---
 
-## Model Performance
+## Predictive Modeling
 
-The three classification models were compared using accuracy, seizure recall, and F1-score.
+Following the exploratory and preprocessing stages, three classification algorithms were evaluated:
+
+- Logistic Regression
+- Random Forest
+- Support Vector Machine (SVM)
+
+The models were compared using:
+
+- Accuracy
+- Seizure Recall
+- F1-Score
+
+### Model Performance Comparison
 
 ![Model Performance Comparison](results/model_performance_comparison.png)
 
@@ -63,58 +76,88 @@ The three classification models were compared using accuracy, seizure recall, an
 | Random Forest | 0.97 | 0.91 | 0.93 |
 | **SVM** | **0.98** | **0.98** | **0.95** |
 
-### Best Model — Support Vector Machine
+---
 
-SVM achieved the strongest overall performance:
+## Key Results
+
+The **Support Vector Machine (SVM)** achieved the strongest overall performance:
 
 - **Accuracy:** 97.8%
 - **Seizure Recall:** 98%
 - **F1-Score:** 0.95
 
-The high seizure recall is particularly important for this classification task because it reflects the model's ability to correctly identify seizure samples.
+Random Forest also performed strongly, achieving approximately **97% accuracy** and **91% seizure recall**.
+
+The results demonstrate how data exploration, preprocessing, feature analysis, and predictive modeling can be combined to distinguish seizure from non-seizure EEG samples.
 
 ---
+## Tools & Technologies
+
+### Data Analysis
+- Python
+- Pandas
+- NumPy
+
+### Data Visualization
+- Matplotlib
+
+### Predictive Modeling
+- scikit-learn
+- Support Vector Machine (SVM)
+- Random Forest
+- Logistic Regression
+
+### Development Environment
+- Jupyter Notebook
+- Google Colab
+
+---
+
 ## Repository Structure
 
-- `data/` — EEG dataset
-- `docs/` — Final project report
-- `notebooks/` — Complete machine learning analysis notebook
-- `results/` — Selected analysis and model-performance visualizations
+- `data/` — EEG dataset used for analysis
+- `docs/` — Final Data Science project report
+- `notebooks/` — Data analysis, EDA, preprocessing, feature analysis, and modeling notebook
+- `results/` — Selected data visualizations and model results
 - `.gitignore` — Git ignore configuration
 - `README.md` — Project documentation
 
 ---
 
-## Tools & Technologies
+## Skills Demonstrated
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- scikit-learn
-- Jupyter Notebook / Google Colab
-- Support Vector Machine (SVM)
-- Random Forest
-- Logistic Regression
+This project demonstrates practical experience in:
+
+- Exploratory Data Analysis (EDA)
+- Data preprocessing and cleaning
+- Data visualization
+- EEG signal analysis
+- Feature engineering
+- Class imbalance handling
+- Predictive modeling
+- Classification
+- Model evaluation
+- Data-driven interpretation of results
+- Technical documentation
 
 ---
 
 ## Documentation
 
-The complete project report is available in the [`docs`](docs/) directory.
+The complete Data Science project report is available in the [`docs`](docs/) directory.
 
-The full machine learning analysis and implementation are available in the [`notebooks`](notebooks/) directory.
+The full analysis workflow and implementation are available in the [`notebooks`](notebooks/) directory.
 
 ---
 
-## Project Status
+## Project Context
 
-This project was developed as an academic machine learning and data science project at **Effat University**.
+This project was developed as an academic **Data Science project at Effat University**.
 
-The repository contains the dataset, analysis notebook, final documentation, and selected results from the completed project.
+The repository documents the complete workflow from understanding and exploring EEG data through preprocessing, signal analysis, predictive modeling, and evaluation.
 
 ---
 
 ## Academic Disclaimer
 
-This project was developed for academic and research purposes. The machine learning results are based on the project dataset and should not be interpreted as a clinically validated diagnostic system.
+This project was developed for academic and research purposes. The analysis and predictive results are based on the project dataset and should not be interpreted as a clinically validated medical diagnostic system.
