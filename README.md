@@ -1,5 +1,11 @@
 # EEG-Based Epileptic Seizure Detection
 
+**Judy Al Imam · Dana Al Mounayer · Dr. Passent Elkafrawy (Effat University)**
+
+📄 [Research paper](docs/eeg_seizure_detection_paper.pdf) · 📊 [Full project report](docs/eeg_seizure_detection_report.pdf) · 📓 [Notebook](notebooks/eeg_seizure_detection.ipynb)
+
+> **SVM: 97.8% accuracy · 98% seizure recall · 0.95 F1.** This analysis feeds the [Smart Wearable Seizure Monitoring](https://github.com/JudyAlimam/smart-wearable-seizure-monitoring) system design.
+
 A data science project focused on analyzing EEG signal data to identify patterns associated with epileptic seizures through exploratory data analysis, preprocessing, feature engineering, signal analysis, and predictive modeling.
 
 ## Project Overview
@@ -116,7 +122,7 @@ The results demonstrate how data exploration, preprocessing, feature analysis, a
 ## Repository Structure
 
 - `data/` — EEG dataset used for analysis
-- `docs/` — Final Data Science project report
+- `docs/` — Research paper and final Data Science project report
 - `notebooks/` — Data analysis, EDA, preprocessing, feature analysis, and modeling notebook
 - `results/` — Selected data visualizations and model results
 - `.gitignore` — Git ignore configuration
@@ -144,7 +150,8 @@ This project demonstrates practical experience in:
 
 ## Documentation
 
-The complete Data Science project report is available in the [`docs`](docs/) directory.
+- [Research paper](docs/eeg_seizure_detection_paper.pdf): *Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection*
+- [Full project report](docs/eeg_seizure_detection_report.pdf)
 
 The full analysis workflow and implementation are available in the [`notebooks`](notebooks/) directory.
 
